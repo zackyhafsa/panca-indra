@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telinga</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>👂 Telinga</h1>
+</header>
+
+<section class="materi-container">
+
+    <img src="Gambar/telinga.jpg" class="materi-foto" style="width:180px; display:block; margin:auto;">
+
+    <p>
+        Telinga adalah pancaindra yang berfungsi untuk mendengar suara. 
+        Suara masuk melalui daun telinga, kemudian diteruskan ke gendang telinga 
+        dan rumah siput untuk diproses, lalu dikirim ke otak. 
+        Untuk menjaga kesehatan telinga, hindari mendengar suara terlalu keras 
+        dan jangan memasukkan benda asing ke dalam telinga.
+    </p>
+
+    <button class="play-button" onclick="playVideo()">▶ Putar Video</button>
+
+    <div class="video-box" id="videoContainer" style="display:none;">
+        <video width="100%" height="200" controls>
+            <source src="video/telinga.mp4" type="video/mp4">
+            Video tidak bisa diputar.
+        </video>
+    </div>
+
+    <a href="materi.html" class="back-btn">Kembali</a>
+
+</section>
+
+<script>
+function playVideo() {
+    document.getElementById("videoContainer").style.display = "block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kulit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🖐 Kulit</h1>
+</header>
+
+<section class="materi-container">
+
+    <img src="Gambar/kulit.jpg" class="materi-foto" style="width:180px; display:block; margin:auto;">
+
+    <p>
+        Kulit adalah pancaindra peraba yang membantu kita merasakan sentuhan, 
+        panas, dingin, dan tekanan. 
+        Kulit melindungi tubuh dari kuman dan menjaga suhu tubuh. 
+        Untuk menjaga kesehatan kulit, kita harus mandi dengan bersih 
+        dan memakai lotion agar kulit tidak kering.
+    </p>
+
+    <button class="play-button" onclick="playVideo()">▶ Putar Video</button>
+
+    <div class="video-box" id="videoContainer" style="display:none;">
+        <video width="100%" height="200" controls>
+            <source src="video/kulit.mp4" type="video/mp4">
+            Video tidak bisa diputar.
+        </video>
+    </div>
+
+    <a href="materi.html" class="back-btn">Kembali</a>
+
+</section>
+
+<script>
+function playVideo() {
+    document.getElementById("videoContainer").style.display = "block";
+}
+</script>
+
+</body>
+</html>
